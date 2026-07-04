@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d1512">
+<title>The Tiki Temple · Every Aspect of the Tiki Bar, Explained</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Bitter:ital,wght@0,400;0,600;1,400&family=Rye&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0d1512; --deep:#122019; --card:#16261e; --card2:#1b2f24;
+  --sand:#f0e2c4; --mut:#a8b59b; --lava:#ff6b3d; --gold:#e8a33d;
+  --hibiscus:#e34f6f; --palm:#4d8a66; --line:rgba(232,163,61,.28);
+  --safe-b:env(safe-area-inset-bottom,0px);
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{background:var(--night);color:var(--sand);font:16px/1.65 'Bitter',Georgia,serif;overflow-x:hidden;
+  background-image:
+    radial-gradient(60% 40% at 80% -5%, rgba(227,79,111,.08), transparent 60%),
+    radial-gradient(50% 35% at 10% 15%, rgba(232,163,61,.06), transparent 60%);
+  padding-bottom:calc(80px + var(--safe-b))}
+h1,h2,h3{font-family:'Shrikhand',cursive;font-weight:400;letter-spacing:.01em}
+main{max-width:660px;margin:0 auto;padding:0 20px}
+.kick{font-family:'Rye',serif;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+
+/* bamboo divider */
+.bamboo{height:10px;margin:34px -20px 0;background:
+ repeating-linear-gradient(90deg,#7a5a2e 0 46px,#8f6b38 46px 50px,#5c431f 50px 54px);
+ border-top:2px solid rgba(0,0,0,.5);border-bottom:2px solid rgba(0,0,0,.5);opacity:.7}
+
+/* ============ HERO ============ */
+.hero{position:relative;text-align:center;padding:74px 20px 46px;
+ background:radial-gradient(120% 100% at 50% 0%, #1d332624 0%, transparent 70%)}
+.hero .torches{font-size:30px;letter-spacing:.6em;display:block;animation:flicker 3.4s infinite}
+@keyframes flicker{0%,100%{opacity:1;text-shadow:0 0 18px rgba(255,107,61,.8)}45%{opacity:.82;text-shadow:0 0 8px rgba(255,107,61,.5)}62%{opacity:.95;text-shadow:0 0 22px rgba(255,107,61,.9)}}
+.hero h1{font-size:clamp(46px,13vw,74px);line-height:.98;margin:20px 0 6px;
+ background:linear-gradient(180deg,var(--gold),var(--lava) 75%);
+ -webkit-background-clip:text;background-clip:text;color:transparent;
+ filter:drop-shadow(0 4px 0 rgba(0,0,0,.55))}
+.hero .sub{font-style:italic;color:var(--mut);font-size:17px;max-width:36ch;margin:10px auto 0}
+.hero .wave{margin-top:26px;color:var(--palm);font-size:20px;letter-spacing:.4em}
+
+/* ============ SECTIONS ============ */
+section{padding:40px 0 4px}
+section>h2{font-size:clamp(28px,8vw,38px);color:var(--gold);margin:8px 0 14px;line-height:1.1}
+section>h2 .n{color:var(--hibiscus)}
+.lede{font-size:17px;color:var(--sand)}
+p{color:var(--mut);margin-bottom:14px}
+p strong{color:var(--sand)}
+em{color:var(--sand)}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:16px 0;
+ box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.card h3{font-size:20px;color:var(--lava);margin-bottom:8px}
+.card.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.card.reveal.in{opacity:1;transform:none}
+
+/* timeline */
+.tl{border-left:3px solid var(--line);margin:18px 0 6px 6px;padding-left:18px}
+.tl .ev{margin-bottom:18px;position:relative}
+.tl .ev::before{content:"";position:absolute;left:-27px;top:6px;width:11px;height:11px;border-radius:50%;
+ background:var(--lava);box-shadow:0 0 10px rgba(255,107,61,.7)}
+.tl .yr{font-family:'Rye',serif;color:var(--gold);font-size:14px;letter-spacing:.1em}
+.tl p{margin:2px 0 0;font-size:14.5px}
+
+/* drink cards */
+.drink{background:linear-gradient(150deg,var(--card2),var(--card));border:1px solid var(--line);
+ border-radius:18px;padding:18px;margin:16px 0;position:relative;overflow:hidden}
+.drink::after{content:attr(data-glyph);position:absolute;right:-6px;bottom:-18px;font-size:92px;opacity:.10;transform:rotate(-12deg)}
+.drink h3{font-size:23px;color:var(--gold)}
+.drink .meta{font-family:'Rye',serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--hibiscus);margin:2px 0 10px}
+.drink p{font-size:14.5px;margin-bottom:8px}
+.spec{background:rgba(0,0,0,.28);border-radius:12px;padding:11px 14px;font-size:13.5px;color:var(--sand);
+ border-left:3px solid var(--lava);font-style:italic}
+
+/* rum grid */
+.rum{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.rum .r{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.rum .r h3{font-size:16px;color:var(--gold);margin-bottom:5px}
+.rum .r p{font-size:13px;margin:0}
+.rum .r .flag{font-size:22px}
+@media(max-width:380px){.rum{grid-template-columns:1fr}}
+
+/* rules list */
+ol.rules{counter-reset:r;list-style:none;margin:14px 0}
+ol.rules li{counter-increment:r;padding:13px 0 13px 52px;position:relative;border-bottom:1px dashed rgba(168,181,155,.2);color:var(--mut);font-size:15px}
+ol.rules li::before{content:counter(r);position:absolute;left:0;top:10px;width:36px;height:36px;border-radius:50%;
+ background:var(--hibiscus);color:var(--night);font-family:'Shrikhand',cursive;font-size:17px;display:flex;align-items:center;justify-content:center}
+ol.rules li strong{color:var(--sand)}
+
+/* pull quote */
+.pull{margin:26px 0;padding:20px 22px;border-top:3px double var(--gold);border-bottom:3px double var(--gold);
+ font-style:italic;font-size:19px;text-align:center;color:var(--sand);line-height:1.5}
+.pull .who{display:block;margin-top:8px;font-family:'Rye',serif;font-style:normal;font-size:11px;letter-spacing:.24em;color:var(--gold);text-transform:uppercase}
+
+/* starter kit */
+.kit{display:flex;flex-direction:column;gap:10px;margin:16px 0}
+.kit .k{display:flex;gap:14px;align-items:baseline;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 15px}
+.kit .k .ico{font-size:20px}
+.kit .k div{font-size:14px;color:var(--mut)}
+.kit .k strong{color:var(--sand);display:block;font-size:15px}
+
+footer{text-align:center;color:var(--mut);font-size:12.5px;padding:44px 20px 20px;font-style:italic}
+footer .tiki{font-size:26px;letter-spacing:.5em;display:block;margin-bottom:10px;filter:grayscale(.2)}
+
+/* nav */
+nav{position:fixed;bottom:0;left:0;right:0;z-index:50;background:rgba(10,16,13,.93);backdrop-filter:blur(14px);
+ -webkit-backdrop-filter:blur(14px);border-top:2px solid #7a5a2e;display:flex;justify-content:space-around;
+ padding:9px 4px calc(9px + var(--safe-b))}
+nav a{color:var(--mut);text-decoration:none;font-size:10.5px;font-family:'Rye',serif;letter-spacing:.06em;text-align:center;padding:3px 8px;border-radius:9px}
+nav a .i{display:block;font-size:18px;margin-bottom:1px}
+nav a.on{color:var(--gold)}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <span class="torches">🔥 🗿 🔥</span>
+  <h1>The Tiki<br>Temple</h1>
+  <p class="sub">Every aspect of the tiki bar — the history, the drinks, the rum, the mugs, the music, the manners.</p>
+  <div class="wave">～～～～～</div>
+</div>
+
+<main>
+
+<!-- ============ HISTORY ============ -->
+<section id="history">
+  <span class="kick">Chapter One</span>
+  <h2>Born in <span class="n">Hollywood,</span> Not Polynesia</h2>
+  <p class="lede">The first thing to understand about tiki: it was never authentic, and it never claimed to be. It's an American fantasy of escape — invented during the Great Depression by a rum-runner with a genius for theater.</p>
+
+  <div class="tl">
+    <div class="ev"><div class="yr">1933</div><p><strong>Don the Beachcomber</strong> opens in Hollywood the moment Prohibition dies. Ernest Gantt — later legally renamed <em>Donn Beach</em> — hangs fishing nets, drapes palm fronds, and starts mixing cheap Caribbean rum into layered "Rhum Rhapsodies." He guards his recipes so jealously that bottles are coded with numbers so even his own bartenders can't steal the specs.</p></div>
+    <div class="ev"><div class="yr">1936</div><p><strong>Victor Bergeron</strong> visits, goes home to Oakland, and converts his bar into <strong>Trader Vic's</strong>. The lifelong Donn-vs-Vic rivalry begins — and builds tiki into an empire of restaurants.</p></div>
+    <div class="ev"><div class="yr">1945–1960s</div><p>GIs return from the Pacific; suburban America falls hard for the South Seas fantasy. A-frame restaurants, backyard luaus, exotica records, tiki rooms in bowling alleys. Peak tiki.</p></div>
+    <div class="ev"><div class="yr">1970s–80s</div><p>The fall. Fresh juice gives way to sour mix and blender slush; the great rooms close or rot. Tiki becomes a punchline.</p></div>
+    <div class="ev"><div class="yr">1990s–2000s</div><p>The resurrection. <strong>Jeff "Beachbum" Berry</strong> tracks down retired Don the Beachcomber bartenders and decodes their secret notebooks, publishing the lost recipes. Craft bartenders realize tiki was serious mixology all along.</p></div>
+    <div class="ev"><div class="yr">Today</div><p>Modern temples — Smuggler's Cove (SF), Latitude 29 (New Orleans), Lost Lake (Chicago), and your neighborhood spots like S.O.S. in Decatur — treat tiki as a craft discipline with a sense of humor.</p></div>
+  </div>
+
+  <div class="pull">"If you can't get to paradise, I'll bring it to you."<span class="who">— Donn Beach</span></div>
+</section>
+
+<div class="bamboo"></div>
+
+<!-- ============ THE CANON ============ -->
+<section id="drinks">
+  <span class="kick">Chapter Two</span>
+  <h2>The <span class="n">Canon</span></h2>
+  <p class="lede">Tiki drinks aren't sweet slush — the real ones are structured like whiskey cocktails wearing a flower shirt: strong, citrus-bright, layered, and precisely balanced.</p>
+
+  <div class="drink reveal" data-glyph="🍹">
+    <h3>Mai Tai</h3>
+    <div class="meta">Trader Vic · 1944 · The Benchmark</div>
+    <p>The drink every tiki bar is judged by. No juice but lime — it's essentially a rum margarita-meets-old-fashioned: aged Jamaican rum, lime, orange curaçao, orgeat (almond syrup), rock candy syrup. Vic and Donn feuded over who invented it until the end; history sides with Vic.</p>
+    <div class="spec">Order it first, anywhere. If it's brown, nutty, and tart — stay. If it's red and comes with pineapple juice, finish it politely and move on.</div>
+  </div>
+
+  <div class="drink reveal" data-glyph="🧟">
+    <h3>Zombie</h3>
+    <div class="meta">Don the Beachcomber · 1934 · The Heavyweight</div>
+    <p>Donn's masterpiece and his most guarded secret: three rums (including 151 demerara), lime, falernum, grenadine, cinnamon, absinthe, and "Don's Mix" (grapefruit + cinnamon). Famously limited to <strong>two per customer</strong> — a rule real bars still honor.</p>
+    <div class="spec">Roughly 4 oz of rum in one glass. Respect it.</div>
+  </div>
+
+  <div class="drink reveal" data-glyph="🐦">
+    <h3>Jungle Bird</h3>
+    <div class="meta">Kuala Lumpur Hilton · 1978 · The Bartender's Favorite</div>
+    <p>The odd bird of the canon: blackstrap rum, <strong>Campari</strong>, pineapple, lime, demerara. The bitter Italian backbone makes it the tiki drink for amaro people — bittersweet, funky, dangerously drinkable.</p>
+    <div class="spec">The modern revival's darling. If the menu has one, someone behind the bar cares.</div>
+  </div>
+
+  <div class="drink reveal" data-glyph="⚓️">
+    <h3>Navy Grog</h3>
+    <div class="meta">Don the Beachcomber · 1941 · The Session Sipper</div>
+    <p>Three rums, lime, grapefruit, honey — served with a hand-packed <em>ice cone</em> around the straw. Sinatra's order. Drier and more grown-up than its cousins.</p>
+  </div>
+
+  <div class="drink reveal" data-glyph="🌴">
+    <h3>Three Dots and a Dash</h3>
+    <div class="meta">Don the Beachcomber · c.1945 · The Victory Drink</div>
+    <p>Morse code for "V" — victory. Rhum agricole and demerara rum with honey, falernum, allspice, and three cherries plus a pineapple spear as the garnish spelling it out.</p>
+  </div>
+
+  <div class="drink reveal" data-glyph="🪐">
+    <h3>Saturn</h3>
+    <div class="meta">J. "Popo" Galsini · 1967 · The Gin Exception</div>
+    <p>Proof tiki isn't only rum: gin, lemon, passion fruit, orgeat, falernum. A world-champion recipe rediscovered by the revival, now a modern standard.</p>
+  </div>
+</section>
+
+<div class="bamboo"></div>
+
+<!-- ============ RUM ============ -->
+<section id="rum">
+  <span class="kick">Chapter Three</span>
+  <h2>Rum is a <span class="n">Library,</span> Not a Bottle</h2>
+  <p class="lede">The core trick of tiki: <strong>blending multiple rums in one drink</strong> to build a flavor no single spirit has. Donn Beach did it first; everyone copied.</p>
+
+  <div class="rum">
+    <div class="r"><div class="flag">🇯🇲</div><h3>Jamaican</h3><p>Funky, overripe-banana intensity — bartenders call it <em>hogo</em>. The loud voice in the blend. (Appleton, Smith & Cross)</p></div>
+    <div class="r"><div class="flag">🇬🇾</div><h3>Demerara</h3><p>From Guyana; dark, smoky, burnt sugar. The bass note — and at 151 proof, the float that gets set on fire. (El Dorado, Hamilton)</p></div>
+    <div class="r"><div class="flag">🇲🇶</div><h3>Agricole</h3><p>Martinique; distilled from fresh cane juice, not molasses. Grassy, vegetal, wild. (Rhum J.M, Clément)</p></div>
+    <div class="r"><div class="flag">🇵🇷</div><h3>Spanish Style</h3><p>Puerto Rico, Cuba lineage; light, clean, dry. The canvas that lets everything else shine. (Don Q, Havana Club)</p></div>
+  </div>
+  <p>A great Zombie might use one of each. That's why a serious tiki bar has 200 bottles behind the bar — it's a rum library with a fire permit.</p>
+</section>
+
+<div class="bamboo"></div>
+
+<!-- ============ PANTRY ============ -->
+<section id="pantry">
+  <span class="kick">Chapter Four</span>
+  <h2>The Secret is the <span class="n">Pantry</span></h2>
+  <p class="lede">Tiki's ingredient bench is deeper than any other cocktail style — and almost all of it is house-made in a good bar.</p>
+  <div class="kit">
+    <div class="k"><span class="ico">🥥</span><div><strong>Orgeat</strong>Almond syrup kissed with orange-flower water. The soul of the Mai Tai. Bad orgeat = bad bar.</div></div>
+    <div class="k"><span class="ico">🌶️</span><div><strong>Falernum</strong>Barbados liqueur-syrup of lime zest, clove, ginger, almond. Tiki's spice cabinet in a bottle.</div></div>
+    <div class="k"><span class="ico">🍯</span><div><strong>Honey & demerara syrups</strong>Donn used honey where Vic used sugar — richer texture, deeper sweetness.</div></div>
+    <div class="k"><span class="ico">🍋</span><div><strong>Fresh citrus, always</strong>The entire 1970s collapse can be summarized as "they stopped squeezing limes."</div></div>
+    <div class="k"><span class="ico">🧊</span><div><strong>Ice as an ingredient</strong>Crushed for dilution and frost, cones for grog, whole cubes for stirred — texture is the point.</div></div>
+  </div>
+</section>
+
+<div class="bamboo"></div>
+
+<!-- ============ AESTHETICS ============ -->
+<section id="vibe">
+  <span class="kick">Chapter Five</span>
+  <h2>The Room is Half the <span class="n">Drink</span></h2>
+  <p class="lede">Tiki is the only cocktail genre where the architecture is part of the recipe. The rules of the room:</p>
+  <div class="card reveal">
+    <h3>🗿 Mugs & idols</h3>
+    <p>The tiki mug is functional folk art — collectors trade limited runs from makers like Munktiki and Tiki Farm the way sneakerheads trade Jordans. Most bars sell theirs; buying one is the accepted souvenir. The carved idols themselves borrow (loosely) from Māori and Polynesian forms — see Chapter Seven.</p>
+  </div>
+  <div class="card reveal">
+    <h3>🎵 Exotica</h3>
+    <p>The soundtrack has a name: <em>exotica</em> — Martin Denny, Les Baxter, Arthur Lyman. Vibraphones, birdcalls, faux-jungle percussion. Recorded in the '50s, still the correct answer.</p>
+  </div>
+  <div class="card reveal">
+    <h3>🏮 Light discipline</h3>
+    <p>No windows, no clocks, no daylight. Pufferfish lamps, glass fishing floats, flame. A great tiki bar at 2 PM feels like 11 PM — that's engineered, and it's why one drink in feels like vacation.</p>
+  </div>
+  <div class="card reveal">
+    <h3>🔥 Fire & theater</h3>
+    <p>Flaming lime shells, volcano bowls, cinnamon sparks. Donn Beach's actual innovation wasn't a drink — it was treating a cocktail as a <em>show</em>.</p>
+  </div>
+</section>
+
+<div class="bamboo"></div>
+
+<!-- ============ ETIQUETTE ============ -->
+<section id="manners">
+  <span class="kick">Chapter Six</span>
+  <h2>How to Drink Like a <span class="n">Regular</span></h2>
+  <ol class="rules">
+    <li><strong>Open with the Mai Tai.</strong> It's the handshake — you learn the bar's whole philosophy in one glass.</li>
+    <li><strong>Respect the two-Zombie rule.</strong> It's not marketing. It's math.</li>
+    <li><strong>Don't ask for it "less strong, more sweet."</strong> Order a Painkiller or a swizzle instead — there's a lighter lane on every menu.</li>
+    <li><strong>Trust the bartender's dealer's choice.</strong> Say the flavors you like ("bitter and funky" / "tart and tropical") and let them cook.</li>
+    <li><strong>Never blow out the flame with your face over it.</strong> 151 is involved. Use the drink's own shadow, or let it burn down.</li>
+    <li><strong>Buy the mug, don't steal it.</strong> Every tiki bar has a shelf of shame. Don't be on it.</li>
+    <li><strong>Tip like the drink took three minutes to build.</strong> Because it did — a Zombie has more ingredients than most entrées.</li>
+  </ol>
+</section>
+
+<div class="bamboo"></div>
+
+<!-- ============ CONTEXT ============ -->
+<section id="context">
+  <span class="kick">Chapter Seven</span>
+  <h2>The Honest <span class="n">Footnote</span></h2>
+  <p class="lede">Modern tiki has grown up about where its imagery came from.</p>
+  <p>The genre borrowed carvings, names, and iconography from real Pacific cultures — Māori, Hawaiian, Marquesan — and blended them into a fantasy that had nothing to do with the people themselves. Today's best bars engage with that honestly: crediting origins, retiring sacred imagery, commissioning Pacific Islander artists, or reframing as "tropical" rather than "tiki." The drinks were always American inventions; the respect is the newer ingredient. Worth knowing while you sip.</p>
+</section>
+
+<div class="bamboo"></div>
+
+<!-- ============ HOME BAR ============ -->
+<section id="home">
+  <span class="kick">Chapter Eight</span>
+  <h2>Start Your Own <span class="n">Temple</span></h2>
+  <p class="lede">Five bottles, three syrups, one mug. The minimum viable paradise:</p>
+  <div class="kit">
+    <div class="k"><span class="ico">1️⃣</span><div><strong>Aged Jamaican rum</strong> — Appleton Estate 8 (the Mai Tai engine)</div></div>
+    <div class="k"><span class="ico">2️⃣</span><div><strong>Blended lightly-aged rum</strong> — Plantation/Planteray 3 Stars or Don Q</div></div>
+    <div class="k"><span class="ico">3️⃣</span><div><strong>Dark demerara</strong> — Hamilton 86 or El Dorado 8</div></div>
+    <div class="k"><span class="ico">4️⃣</span><div><strong>Orange curaçao + Campari</strong> — Mai Tais and Jungle Birds unlocked</div></div>
+    <div class="k"><span class="ico">5️⃣</span><div><strong>Orgeat, falernum, demerara syrup</strong> — buy good (Small Hand Foods, BG Reynolds) or make your own</div></div>
+    <div class="k"><span class="ico">🗿</span><div><strong>One proper mug</strong> — because a Mai Tai in a pint glass is just a beverage</div></div>
+  </div>
+  <p>Add crushed ice (a Lewis bag and a mallet count), fresh limes by the bag, and Martin Denny on the speakers. That's a tiki bar. Population: you.</p>
+</section>
+
+<footer>
+  <span class="tiki">🗿 🗿 🗿</span>
+  Mixed with aloha & history · The Tiki Temple · MMXXVI<br>
+  Sources: Jeff "Beachbum" Berry's <em>Potions of the Caribbean</em> & <em>Sippin' Safari</em>, Martin & Rebecca Cate's <em>Smuggler's Cove</em>
+</footer>
+
+</main>
+
+<nav>
+  <a href="#history" class="on"><span class="i">🗿</span>History</a>
+  <a href="#drinks"><span class="i">🍹</span>Drinks</a>
+  <a href="#rum"><span class="i">🥃</span>Rum</a>
+  <a href="#vibe"><span class="i">🏮</span>Vibe</a>
+  <a href="#home"><span class="i">🏠</span>DIY</a>
+</nav>
+
+<script>
+// scroll-reveal
+const rio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>rio.observe(el));
+// nav highlight
+const ids=['history','drinks','rum','vibe','home'];
+const links=[...document.querySelectorAll('nav a')];
+const nio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-25% 0px -65% 0px'});
+ids.forEach(id=>{const el=document.getElementById(id);if(el)nio.observe(el)});
+</script>
+</body>
+</html>
